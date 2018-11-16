@@ -37,7 +37,9 @@ A franchise can receive and redeem tokens of fiat currencies issued by another f
 
 ## Approach
 
-Use the technologies developed for global blockchains to model the process described above to create a clear, well-defined API to enable consensus between independent but collaborating franchises of an organization.
+Use the technologies developed for global blockchains to model the process described above to create a clear, well-defined API to enable consensus between independent but collaborating franchises of an organization. 
+
+Establish a set of simplest (but not simpler) set of contracts that are able to enable individual nodes to share the necessary information and bridge with their own.
 
 ## Objects and messages
 
@@ -74,3 +76,4 @@ Contribution / Workunit : address (can be used to lookup project information at 
      * if all above yes, approved = true 
 * amount (amount, currency)
 * state: unknown|approved|rejected|redeemed
+* hash of the WorkUnit description (timesheet text snapshot hash)
