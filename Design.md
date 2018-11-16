@@ -34,12 +34,11 @@ Token
 * issuer: address
 * redeemed: false|true
 
-Escrow / Retainer (represented as a smart contract address)
+Escrow / Retainer (represented as a smart contract address, lookup in franchise for information)
 
 * deposit(token)
 * approveForWork(address)
 * close() (unspent tokens return to the address having deposited that token)
-* projectId (lookup in franchise for information)
 * owners : addresses
 * members : addresses
 
@@ -53,6 +52,5 @@ Contribution / Workunit : address (can be used to lookup project information at 
      * is the producer a member of the project?
      * is there sufficient funds in the escrow to redeem this?
      * if all above yes, approved = true 
-* WorkId : address
 * amount (amount, currency)
 * state: unknown|approved|rejected|redeemed
