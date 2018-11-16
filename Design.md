@@ -32,6 +32,10 @@ Redeeming is when the token finds its way back to the issuer and the issuer tran
 
 A franchise can receive and redeem tokens of fiat currencies issued by another franchise in the network. Network is defined by legal entities that have entered real-world contracts with each others. In case of an imbalance of funds (one franchise is redeeming a larger net balance than other issuers) the other franchises are obligated by contractual obligations to transfer funds in a supplier/client relationship.
 
+## Approach
+
+Use the technologies developed for global blockchains to model the process described above to create a clear, well-defined API to enable consensus between independent but collaborating franchises of an organization.
+
 ## Objects and messages
 
 Token
