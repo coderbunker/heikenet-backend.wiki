@@ -4,9 +4,12 @@
 * currency conversion: we have the fiat in possession and should only convert when redeeming the tokens representing that fiat. when do we convert? what exchange rate are we using?
 * how do track work done and how do we convert/reward to token?
 * how do we escrow funds for retainer contracts?
-* how do we authorize/revoke franchises?
-* what happens when we close a project?
+* how do we authorize/revoke franchises? who is the superuser authorized to do that? does it happen on the chain or off?
+* what happens when we close a escrow/project?
 * what is stored on the blockchain vs what is stored at each participating nodes (franchises)
+* how do we match real world employment contract and supplier/client contracts, and partners contracts, NDA on the blockchain?
+* how do we manage roles? how to we allow for different profiles (freelancers, clients, investors, managers)?
+* how do franchise store and share underlying heavyweight information attached to each entity? (work description, freelancers profile pictures, profile information, contact information, etc)? how do they ensure that only people having granted access to information share that information
 
 ## Description of the process
 
