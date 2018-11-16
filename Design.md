@@ -1,11 +1,12 @@
 
 ## Challenges / things that need to be covered
 
-* currency conversion: we have the fiat in possession and should only convert when redeeming the tokens representing that fiat
+* currency conversion: we have the fiat in possession and should only convert when redeeming the tokens representing that fiat. when do we convert? what exchange rate are we using?
 * how do track work done and how do we convert/reward to token?
-* how do we escrow funds?
+* how do we escrow funds for retainer contracts?
 * how do we authorize/revoke franchises?
 * what happens when we close a project?
+* what is stored on the blockchain vs what is stored at each participating nodes (franchises)
 
 ## Description of the process
 
@@ -13,7 +14,7 @@
 
 ANYONE can issue token, but people only probably want to work for tokens that are redeemable at a franchise with which they have contractual relationship. 
 
-When issuing token, a franchise (from an organizational network - multiple organizations can be participating concurrently) are promising redeeming against the store value in that denomination. Token have variable face value and also associated to one specific fiat currency. The token circulates and splits and combines in that currency, with the frontends showing equivalent values in the local currencies. 
+When issuing token, a franchise (from an organisational network - multiple organisations can be participating concurrently) are promising redeeming against the store value in that denomination. Token have variable face value and also associated to one specific fiat currency. The token circulates and splits and combines in that currency, with the frontends showing equivalent values in the local currencies. 
 
 Desired hourly rate are converted at estimated (current hourly rate) but actually computed in the main funding currency. 
 
