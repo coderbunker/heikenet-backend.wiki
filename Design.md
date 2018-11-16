@@ -9,21 +9,27 @@
 
 ## Description of the process
 
+### conversion from fiat to tokens
+
 ANYONE can issue token, but people only probably want to work for tokens that are redeemable at a franchise with which they have contractual relationship. 
 
-When issuing token, a franchise (from an organizational network - multiple organizations can be participating concurrently) are promising redeeming against the store value in that denomination. 
-
-The token circulates and splits and combines in that currency, with the frontends showing equivalent values in the local currencies. 
+When issuing token, a franchise (from an organizational network - multiple organizations can be participating concurrently) are promising redeeming against the store value in that denomination. Token have variable face value and also associated to one specific fiat currency. The token circulates and splits and combines in that currency, with the frontends showing equivalent values in the local currencies. 
 
 Desired hourly rate are converted at estimated (current hourly rate) but actually computed in the main funding currency. 
 
-Redeeming is when the token finds its way back to the issuer and the issuer transfers out (in the real-world) the exact amount represented by that token (minus transaction fees).
-
 Tokens can be put in an escrow (smart contract).
+
+### Creation and approval of WorkUnit
 
 WorkUnit can be created at anytime by anyone against any escrow (aka project). However, it must be approved by one of the escrow account owner to be redeemed into the tokens stored in that currency (conversion is computed at the moment of approval) AND only if the escrow is sufficiently funded to be for that approved work.
 
-disapproved work can be sent to arbitrage by the franchise (or network of franchises) that contracted with the client.
+Disapproved work can be sent to arbitrage by the franchise (or network of franchises) that contracted with the client.
+
+### conversion back to fiat
+
+Redeeming is when the token finds its way back to the issuer and the issuer transfers out (in the real-world) the exact amount represented by that token (minus transaction fees) converted to the local currency available to the franchise and converted at the exchange rate (if necessary) at the moment it is redeemed.
+
+A franchise can receive and redeem tokens of fiat currencies issued by another franchise in the network. Network is defined by legal entities that have entered real-world contracts with each others. In case of an imbalance of funds (one franchise is redeeming a larger net balance than other issuers) the other franchises are obligated by contractual obligations to transfer funds in a supplier/client relationship.
 
 ## Objects and messages
 
